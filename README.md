@@ -1,6 +1,7 @@
 # all versions in releases, for if ur school doesnt block github
 ### everything you need to know is below, please read before using
-- if youre stupid and cant find releases, https://github.com/anc-w/vertx/releases
+- VERTX IS A FORK OF GUST BY NAUTILUS LABS
+- if you cant find releases, you can use the link https://github.com/anc-w/vertx/releases
 - in releases click the blue vertx-versionHere for a direct download
 - make sure you get the most recent version
 - if you still cant find releases, latest version is also vertx.html in the main branch for the loader, you can also download the loader in releases
