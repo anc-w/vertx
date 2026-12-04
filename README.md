@@ -1,6 +1,5 @@
 # all versions in releases, for if ur school doesnt block github
 ### everything you need to know is below, please read before using
-- first off, vertx is a fork of "GUST" by Nautilus Labs
 - if youre stupid and cant find releases, https://github.com/anc-w/vertx/releases
 - in releases click the blue vertx-versionHere for a direct download
 - make sure you get the most recent version
