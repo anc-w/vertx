@@ -12,8 +12,8 @@
 - and most importantly, have fun!
 
 **most recent important dev announcement(s)**<br>
-"github updated again, future updates possibly delayed"<br>
-*- anc @ 11/23/26*
+"none"<br>
+*- none*
 
 **ignore**<br>
 add vertx.html then release, ensure version tag is correct in all places
